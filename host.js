@@ -1,4 +1,4 @@
-/* Command Center, web version.
+/* Personal Dashboard, web version.
    Signs in with Microsoft, then loads the private dashboard (code and styles) from the signed-in
    user's own OneDrive and talks to Microsoft Graph directly from the browser.
    This repository holds no data, no secrets and no personal settings: config.js only names the
@@ -235,7 +235,7 @@
 
   /* ---------- load the private dashboard from OneDrive ---------- */
   async function loadApp() {
-    gate("Loading your Command Center…");
+    gate("Loading your Personal Dashboard…");
     if (!C.appFolder) throw fail("config.js doesn't name the OneDrive folder that holds the dashboard.", "host_error");
     const base = String(C.appFolder).replace(/\/+$/, "");
     const p = n => "/me/drive/root:" + (base + "/" + n).split("/").map(encodeURIComponent).join("/");

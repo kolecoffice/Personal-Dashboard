@@ -1,4 +1,4 @@
-# Command Center (web)
+# Personal Dashboard (web)
 
 A sign-in shell for a private dashboard. It holds no data and no secrets.
 
